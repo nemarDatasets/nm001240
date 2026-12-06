@@ -1,0 +1,25 @@
+{
+  "Name": "Harnessing New Frontiers in Art Therapy: An Interactive Installation Integrating EEG, VR, and AIGC for the Alleviation of Negative Emotions",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Chenghong, Cen",
+    "Kang, Li",
+    "Jing, Xu",
+    "Guanghui, Huang",
+    "Tan, Jiang"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://www.scidb.cn/detail?dataSetId=3a8d8eed07fc4494ab89d201059314f3"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3389/fpsyg.2025.1665506",
+    "https://www.scidb.cn/detail?dataSetId=3a8d8eed07fc4494ab89d201059314f3",
+    "https://doi.org/10.57760/sciencedb.08758"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
