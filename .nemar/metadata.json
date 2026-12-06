@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Chenghong, Cen": {},
+    "Kang, Li": {},
+    "Jing, Xu": {},
+    "Guanghui, Huang": {},
+    "Tan, Jiang": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fpsyg.2025.1665506",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.57760/sciencedb.08758",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001240",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001240",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Harnessing New Frontiers in Art Therapy: An Interactive Installation Integrating EEG, VR, and AIGC for the Alleviation of Negative Emotions",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "594 MB (302 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains EEG recordings and PANAS questionnaire measures collected from 30 participants before and after an interactive art therapy installation. The installation integrates EEG, virtual reality, and AI-generated content (AIGC) and was designed to alleviate negative emotions. The EEG data are provided in BIDS format as pre- and post-experience recordings.",
+  "methods_description": "Participants were measured before and after the experiment with the PANAS scale and with EEG equipment. Recordings were sampled at 128 Hz, and the data were analysed with SPSS. The original EDF and EEGLAB files were converted to BIDS, with the EEGLAB signals rewritten as float32 BrainVision.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "art therapy"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "negative emotions"
+    },
+    {
+      "term": "PANAS"
+    },
+    {
+      "term": "AI-generated content"
+    }
+  ],
+  "source_hash": "4cc4694ef5d1a9091d4342e1952bf5d248edc9ec0c3e5e0b781a42d92c89c1ee"
+}
