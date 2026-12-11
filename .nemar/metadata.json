@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Harnessing New Frontiers in Art Therapy: An Interactive Installation Integrating EEG, VR, and AIGC for the Alleviation of Negative Emotions",
-  "description": "EEG dataset from an interactive art therapy installation that combines EEG, virtual reality, and AI-generated content to alleviate negative emotions. It contains 180 recordings from 30 participants, collected before and after the intervention, and is accompanied by PANAS scale measurements of emotional state. The BIDS conversion preserves the signal values of the original release.",
-  "methods_description": "Participants were measured before and after the interactive installation experience with EEG (sampled at 128 Hz) and the PANAS scale. Data were analyzed with SPSS. Original EEGLAB recordings were converted to BrainVision float32 format and EDF files were copied unmodified.",
+  "description": "EEG and PANAS data collected before and after an interactive art therapy installation that combines EEG, virtual reality, and AI-generated content (AIGC) to alleviate negative emotions. The dataset contains 180 EEG recordings from 30 participant labels, recorded at 128 Hz across pre and post tasks, plus PANAS scale measurements. It supports study of emotion regulation in technology-mediated art therapy.",
+  "methods_description": "Participants were measured before and after the interactive installation experience using both the PANAS scale and EEG equipment. Recordings were sampled at 128 Hz, and SPSS was used for the original data analysis. This BIDS version converts the source EDF and EEGLAB files, rewriting EEGLAB signals as float32 BrainVision.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,18 +24,16 @@
       "term": "virtual reality"
     },
     {
-      "term": "negative emotions"
+      "term": "emotion regulation"
     },
     {
-      "term": "emotion regulation"
+      "term": "negative emotions"
     },
     {
       "term": "PANAS"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "AI-generated content"
     }
   ],
   "related_identifiers": [
@@ -79,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ddf12bbfcae939bc86179313e345abde68af1763b8796264551c5524e34cca7a"
+  "source_hash": "a34ba806ea196ccc38cd3a6e491120c4fcc657f3c996019179908a8df905d7d3"
 }
