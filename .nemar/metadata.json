@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Harnessing New Frontiers in Art Therapy: An Interactive Installation Integrating EEG, VR, and AIGC for the Alleviation of Negative Emotions",
+  "description": "EEG and PANAS data collected from 30 participants before and after an interactive art therapy installation that combines EEG, virtual reality, and AI-generated content (AIGC) to alleviate negative emotions. The dataset includes pre- and post-intervention EEG recordings alongside PANAS scale measurements. It is a BIDS conversion of the original Science Data Bank release.",
+  "methods_description": "Participants were measured before and after the interactive installation experience using the PANAS scale and EEG recording. Recordings were sampled at 128 Hz, and the original analysis was performed in SPSS. Source EEGLAB files were converted to BrainVision float32 format, and EDF files were copied unmodified.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Chenghong, Cen": {},
     "Kang, Li": {},
@@ -8,11 +13,34 @@
     "Guanghui, Huang": {},
     "Tan, Jiang": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "art therapy"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "negative emotions"
+    },
+    {
+      "term": "emotion regulation"
+    },
+    {
+      "term": "PANAS"
+    },
+    {
+      "term": "generative AI"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.3389/fpsyg.2025.1665506",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.57760/sciencedb.08758",
@@ -30,14 +58,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Harnessing New Frontiers in Art Therapy: An Interactive Installation Integrating EEG, VR, and AIGC for the Alleviation of Negative Emotions",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "594 MB (302 files)"
   ],
@@ -52,27 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains EEG recordings and PANAS questionnaire measures collected from 30 participants before and after an interactive art therapy installation. The installation integrates EEG, virtual reality, and AI-generated content (AIGC) and was designed to alleviate negative emotions. The EEG data are provided in BIDS format as pre- and post-experience recordings.",
-  "methods_description": "Participants were measured before and after the experiment with the PANAS scale and with EEG equipment. Recordings were sampled at 128 Hz, and the data were analysed with SPSS. The original EDF and EEGLAB files were converted to BIDS, with the EEGLAB signals rewritten as float32 BrainVision.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "art therapy"
-    },
-    {
-      "term": "virtual reality"
-    },
-    {
-      "term": "negative emotions"
-    },
-    {
-      "term": "PANAS"
-    },
-    {
-      "term": "AI-generated content"
-    }
-  ],
-  "source_hash": "4cc4694ef5d1a9091d4342e1952bf5d248edc9ec0c3e5e0b781a42d92c89c1ee"
+  "source_hash": "fde4389b315db6a91892bcd60ad211fe9db6eba314a3954813cee89b47304fb6"
 }
