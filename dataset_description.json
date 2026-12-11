@@ -12,7 +12,9 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://www.scidb.cn/detail?dataSetId=3a8d8eed07fc4494ab89d201059314f3"
+      "DOI": "10.57760/sciencedb.08758",
+      "URL": "https://www.scidb.cn/detail?dataSetId=3a8d8eed07fc4494ab89d201059314f3",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -20,6 +22,9 @@
     "https://www.scidb.cn/detail?dataSetId=3a8d8eed07fc4494ab89d201059314f3",
     "https://doi.org/10.57760/sciencedb.08758"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The studies involving humans were approved by the Research Ethics Committee (REC) of the University of Macau and conducted in accordance with local legislation and institutional requirements; all participants provided written informed consent (Chenghong et al., Frontiers in Psychology, 2025, doi:10.3389/fpsyg.2025.1665506)."
+  ]
 }

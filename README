@@ -13,7 +13,7 @@ This BIDS dataset contains 180 recordings (60 EDF, 120 EEGLAB) from 30 subject l
 Chenghong, Cen, Kang, Li, Jing, Xu, Guanghui, Huang, Tan, Jiang. "Harnessing New Frontiers in Art Therapy: An Interactive Installation Integrating EEG, VR, and AIGC for the Alleviation of Negative Emotions". https://www.scidb.cn/detail?dataSetId=3a8d8eed07fc4494ab89d201059314f3. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
 
 ## Source
-Upstream record: Harnessing New Frontiers in Art Therapy: An Interactive Installation Integrating EEG, VR, and AIGC for the Alleviation of Negative Emotions, https://doi.org/10.57760/sciencedb.08758 (CC-BY-4.0), retrieved 2026-12-06.
+Upstream record: Harnessing New Frontiers in Art Therapy: An Interactive Installation Integrating EEG, VR, and AIGC for the Alleviation of Negative Emotions, https://doi.org/10.57760/sciencedb.08758 (version 1, CC-BY-4.0), retrieved 2026-12-06.
 Associated publication: https://doi.org/10.3389/fpsyg.2025.1665506
 Participant count: the upstream record's description states no participant count (its other files or its paper may); the 30 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
 
@@ -33,7 +33,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+- Ethics approvals recorded in dataset_description.json (from Chenghong et al., Frontiers in Psychology 2025, doi:10.3389/fpsyg.2025.1665506): Approved by the Research Ethics Committee (REC) of the University of Macau, with written informed consent obtained from all participants.
 
 ## At a glance
 
@@ -41,4 +41,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 
 ## Ethics
 
-No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
+From Chenghong et al. (2025, Frontiers in Psychology, doi:10.3389/fpsyg.2025.1665506): The studies involving humans were approved by the Research Ethics Committee (REC) of the University of Macau and conducted in accordance with local legislation and institutional requirements, with written informed consent obtained from all participants.
