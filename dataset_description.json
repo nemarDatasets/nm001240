@@ -26,5 +26,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The studies involving humans were approved by Research Ethics Committee (REC), University of Macau. The studies were conducted in accordance with the local legislation and institutional requirements. Written informed consent for participation was not required from the participants or the participants' legal guardians/next of kin in accordance with the national legislation and the institutional requirements."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001240"
 }
