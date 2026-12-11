@@ -1,3 +1,6 @@
+1.0.3 2026-12-11
+  - Replace EthicsApprovals and README ethics text with verbatim PMC12702737 statement (REC, University of Macau; written informed consent waived per national legislation and institutional requirements) and bump Version to 1.0.3.
+
 1.0.2 2026-12-11
   - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata and NeuralReport files in regular Git.
   - Add ScienceDB DOI (10.57760/sciencedb.08758) and pinned Version (1) to SourceDatasets, and record Research Ethics Committee (REC) of the University of Macau approval (doi:10.3389/fpsyg.2025.1665506).

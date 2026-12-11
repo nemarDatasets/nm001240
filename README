@@ -33,7 +33,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json (from Chenghong et al., Frontiers in Psychology 2025, doi:10.3389/fpsyg.2025.1665506): Approved by the Research Ethics Committee (REC) of the University of Macau, with written informed consent obtained from all participants.
+- Ethics approvals recorded in dataset_description.json (from Chenghong et al., Frontiers in Psychology 2025, doi:10.3389/fpsyg.2025.1665506): Approved by Research Ethics Committee (REC), University of Macau (PMC12702737, doi:10.3389/fpsyg.2025.1665506; written informed consent was waived per institutional and national legislation).
 
 ## At a glance
 
@@ -41,4 +41,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 
 ## Ethics
 
-From Chenghong et al. (2025, Frontiers in Psychology, doi:10.3389/fpsyg.2025.1665506): The studies involving humans were approved by the Research Ethics Committee (REC) of the University of Macau and conducted in accordance with local legislation and institutional requirements, with written informed consent obtained from all participants.
+From Chenghong et al. (2025, Frontiers in Psychology, doi:10.3389/fpsyg.2025.1665506): The studies involving humans were approved by Research Ethics Committee (REC), University of Macau. The studies were conducted in accordance with the local legislation and institutional requirements. Written informed consent for participation was not required from the participants or the participants' legal guardians/next of kin in accordance with the national legislation and the institutional requirements.
