@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Harnessing New Frontiers in Art Therapy: An Interactive Installation Integrating EEG, VR, and AIGC for the Alleviation of Negative Emotions",
-  "description": "EEG and PANAS data collected from 30 participants before and after an interactive art therapy installation that combines EEG, virtual reality, and AI-generated content (AIGC) to alleviate negative emotions. The dataset includes pre- and post-intervention EEG recordings alongside PANAS scale measurements. It is a BIDS conversion of the original Science Data Bank release.",
-  "methods_description": "Participants were measured before and after the interactive installation experience using the PANAS scale and EEG recording. Recordings were sampled at 128 Hz, and the original analysis was performed in SPSS. Source EEGLAB files were converted to BrainVision float32 format, and EDF files were copied unmodified.",
+  "description": "EEG dataset from an interactive art therapy installation that combines EEG, virtual reality, and AI-generated content to alleviate negative emotions. It contains 180 recordings from 30 participants, collected before and after the intervention, and is accompanied by PANAS scale measurements of emotional state. The BIDS conversion preserves the signal values of the original release.",
+  "methods_description": "Participants were measured before and after the interactive installation experience with EEG (sampled at 128 Hz) and the PANAS scale. Data were analyzed with SPSS. Original EEGLAB recordings were converted to BrainVision float32 format and EDF files were copied unmodified.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,9 @@
       "term": "PANAS"
     },
     {
-      "term": "generative AI"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -77,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "fde4389b315db6a91892bcd60ad211fe9db6eba314a3954813cee89b47304fb6"
+  "source_hash": "ddf12bbfcae939bc86179313e345abde68af1763b8796264551c5524e34cca7a"
 }
